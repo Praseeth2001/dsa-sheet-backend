@@ -8,7 +8,12 @@ import progressRoutes from "./routes/progress.routes.js";
 
 const app = express();
 
-app.use(cors());
+app.use(
+  cors({
+    origin: "http://dsa-sheet-frontend-praseeth.s3-website.eu-north-1.amazonaws.com",
+    credentials: true,
+  }),
+);
 
 app.use(express.json());
 
